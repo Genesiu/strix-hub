@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strix-hub"
+version = "1.1.0"
+description = "Multi-Tenant Task Orchestration Console & Dual-Channel Model Gateway for Strix AI Pentester"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Genesiu", email = "dupeng139@139.com" }
+]
+keywords = ["strix", "pentesting", "security", "ai-agent", "orchestration", "multi-tenant", "model-router"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+strix-hub = "strix_hub.main:main"
